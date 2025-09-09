@@ -1,5 +1,13 @@
-## Hi there 👋
+<h1>Hi 👋, I'm Vanessa Flores</h1>
 
+<p align="left">I am a Software Engineering student.</p>
+
+- 🤓 I like to learn new things.
+- 😄 I am currently learning React on my own.
+- 💬 I am currently open to a new job opportunity.
+
+<h2>Programming languages ​​and tools</h2> 
+<img src="https://skillicons.dev/icons?i=py,cs,cpp,java,js,mysql,html,css,angular,vue,flutter,postman,git,github,figma"/>
 <!--
 **Flores-Vanessa/Flores-Vanessa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
